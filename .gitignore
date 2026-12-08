@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.browsers/
+testes_locais/
+tools/
+*.tmp
+*.log

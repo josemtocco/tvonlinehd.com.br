@@ -1,0 +1,15 @@
+test_ativo_zera_falhas (test_projeto.TestProjeto.test_ativo_zera_falhas) ... ok
+test_ausente_e_inativo_removido (test_projeto.TestProjeto.test_ausente_e_inativo_removido) ... ok
+test_ausente_mas_ativo_mantido (test_projeto.TestProjeto.test_ausente_mas_ativo_mantido) ... ok
+test_catalogo_e_urls (test_projeto.TestProjeto.test_catalogo_e_urls) ... ok
+test_catalogo_rejeita_vazio (test_projeto.TestProjeto.test_catalogo_rejeita_vazio) ... ok
+test_classificacao_rede_e_reproducao (test_projeto.TestProjeto.test_classificacao_rede_e_reproducao) ... ok
+test_inconclusivo_e_apagao_preservam (test_projeto.TestProjeto.test_inconclusivo_e_apagao_preservam) ... ok
+test_multicategorias (test_projeto.TestProjeto.test_multicategorias) ... ok
+test_novos (test_projeto.TestProjeto.test_novos) ... ok
+test_seis_falhas_e_tombstone (test_projeto.TestProjeto.test_seis_falhas_e_tombstone) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK

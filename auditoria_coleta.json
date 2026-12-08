@@ -1,0 +1,102 @@
+{
+  "pages": [
+    {
+      "url": "https://www.tvonlinehd.com.br/",
+      "channels": 603,
+      "next_links": [],
+      "categories": [
+        {
+          "id": 0,
+          "name": "Todos"
+        },
+        {
+          "id": 1,
+          "name": "Esportes"
+        },
+        {
+          "id": 2,
+          "name": "Infantil"
+        },
+        {
+          "id": 3,
+          "name": "Documentários"
+        },
+        {
+          "id": 4,
+          "name": "Filmes e Séries"
+        },
+        {
+          "id": 5,
+          "name": "Noticias"
+        },
+        {
+          "id": 6,
+          "name": "Abertos"
+        },
+        {
+          "id": 9,
+          "name": "Gospel"
+        },
+        {
+          "id": 10,
+          "name": "Culinária"
+        }
+      ],
+      "method": "Catálogo integral DATA lido do JavaScript público; filtros locais não paginam."
+    }
+  ],
+  "complete": true,
+  "collected_at": "2026-12-08T01:04:33.888679+00:00",
+  "browser": {
+    "checked_at": "2026-12-08T01:04:35.582870+00:00",
+    "all_cards": 603,
+    "categories": [
+      {
+        "category": "Todos",
+        "count": 603,
+        "all_ids_match": true
+      },
+      {
+        "category": "Esportes",
+        "count": 19,
+        "all_ids_match": true
+      },
+      {
+        "category": "Infantil",
+        "count": 21,
+        "all_ids_match": true
+      },
+      {
+        "category": "Documentários",
+        "count": 5,
+        "all_ids_match": true
+      },
+      {
+        "category": "Filmes e Séries",
+        "count": 37,
+        "all_ids_match": true
+      },
+      {
+        "category": "Noticias",
+        "count": 34,
+        "all_ids_match": true
+      },
+      {
+        "category": "Abertos",
+        "count": 422,
+        "all_ids_match": true
+      },
+      {
+        "category": "Gospel",
+        "count": 61,
+        "all_ids_match": true
+      },
+      {
+        "category": "Culinária",
+        "count": 4,
+        "all_ids_match": true
+      }
+    ],
+    "pagination_exhausted": true
+  }
+}
