@@ -1,1 +1,74 @@
-
+name: Atualizar M3U TV Online HD
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: atualizar-tvonlinehd
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Instalar dependências
+        run: |
+          python -m pip install -r requirements.txt
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m playwright install --with-deps chromium
+      - name: Testes de retenção e integridade
+        run: python -m unittest discover -s tests -v
+      - name: Coletar tudo e testar reprodução
+        run: python gerar_m3u.py --browser-audit --workers 16 --seconds 4 --timeout 35
+      - name: Publicar estado, listas e relatórios
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          files=(tvonlinehd.m3u lista_confirmada.m3u estado_canais.json fontes_site.json auditoria_coleta.json relatorio.json ultima_execucao.txt)
+          # Salva apenas saídas, permitindo sincronizar sem conflitos de rebase.
+          backup=$(mktemp -d)
+          expected_state=$(git rev-parse --verify HEAD:estado_canais.json 2>/dev/null || echo absent)
+          for f in "${files[@]}"; do cp "$f" "$backup/$f"; done
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "$BRANCH"
+            remote_state=$(git rev-parse --verify "origin/$BRANCH:estado_canais.json" 2>/dev/null || echo absent)
+            if [ "$remote_state" != "$expected_state" ]; then
+              echo "Estado remoto mudou durante a coleta. Execute novamente para nao sobrescrever contadores." >&2
+              exit 1
+            fi
+            git reset --hard "origin/$BRANCH"
+            for f in "${files[@]}"; do cp "$backup/$f" "$f"; done
+            git add -- "${files[@]}"
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Atualiza catálogo M3U, reprodução e estado persistente'
+            if git push origin "HEAD:$BRANCH"; then exit 0; fi
+            sleep $((attempt * 5))
+          done
+          echo 'Falha ao publicar. Os arquivos ficam no artefato da execução.' >&2
+          exit 1
+      - name: Guardar resultados e diagnóstico
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultado-tvonlinehd-${{ github.run_number }}
+          path: |
+            *.m3u
+            estado_canais.json
+            fontes_site.json
+            auditoria_coleta.json
+            relatorio.json
+            ultima_execucao.txt
+          retention-days: 14
