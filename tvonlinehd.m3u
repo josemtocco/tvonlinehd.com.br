@@ -880,11 +880,6 @@ https://video04.logicahost.com.br/tvapostolos/tvapostolos/chunklist_w1072270158.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-arapuan" tvg-name="TV Arapuan" tvg-logo="https://glostv.com/wp-content/uploads/mais-um-1.webp" group-title="Abertos",TV Arapuan
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-aratu" tvg-name="TV Aratu" tvg-logo="https://glostv.com/wp-content/uploads/discovery-1-150x150.webp" group-title="Abertos",TV Aratu
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1560,6 +1555,11 @@ https://59d39900ebfb8.streamlock.net/tvpantanalms/tvpantanalms/chunklist_w173308
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stmv5.samcast.com.br/marcos3057/marcos3057/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-paraense" tvg-name="TV Paraense" tvg-logo="https://glostv.com/wp-content/uploads/a-fazenda5-1-1-150x150.webp" group-title="Abertos",TV Paraense
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-parana-turismo" tvg-name="TV Parana Turismo" tvg-logo="https://glostv.com/wp-content/uploads/tg-150x150.webp" group-title="Abertos",TV Parana Turismo
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2690,11 +2690,6 @@ https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
-#EXTINF:-1 tvg-id="record-news-es" tvg-name="Record News Es" tvg-logo="https://glostv.com/wp-content/uploads/caze-tv-1-150x150.webp" group-title="Noticias",Record News Es
-#EXTGRP:Noticias
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://5cf4a2c2512a2.streamlock.net/8016/8016/playlist.m3u8
 #EXTINF:-1 tvg-id="ribeirao-web-news" tvg-name="Ribeirão Web News" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/qZOOT6J4-mW6k2bi_YQz0tBhn_kp60fO.jpg" group-title="Noticias",Ribeirão Web News
 #EXTGRP:Noticias
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
