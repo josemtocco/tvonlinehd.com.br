@@ -135,11 +135,6 @@ https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
-#EXTINF:-1 tvg-id="canal-plural-ao-vivo" tvg-name="Canal Plural Ao Vivo" tvg-logo="https://glostv.com/wp-content/uploads/nova-era1-1.webp" group-title="Abertos",Canal Plural Ao Vivo
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://stmv2.samcast.com.br/osc6197/osc6197/playlist.m3u8
 #EXTINF:-1 tvg-id="canal-ricos" tvg-name="Canal Ricos" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_122_1781316851.png" group-title="Abertos",Canal Ricos
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -210,6 +205,11 @@ https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://v01.taaqui.org/creativetvbrasil/creativetvbrasil/playlist.m3u8
+#EXTINF:-1 tvg-id="crn-tv" tvg-name="CRN TV" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_511_1785426303.png" group-title="Abertos",CRN TV
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv7.voxtvhd.com.br/crntv/crntv/playlist.m3u8
 #EXTINF:-1 tvg-id="demais-tv" tvg-name="Demais TV" tvg-logo="https://televisao.tv/images/demais-tv.webp" group-title="Abertos",Demais TV
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -260,11 +260,6 @@ https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://video04.logicahost.com.br/schamlztv/schamlztv/playlist.m3u8
-#EXTINF:-1 tvg-id="imob-tv" tvg-name="Imob TV" tvg-logo="https://glostv.com/wp-content/uploads/top-fm-sp-1-1-1.webp" group-title="Abertos",Imob TV
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://stmv2.srvif.com/mm03132026/mm03132026/playlist.m3u8
 #EXTINF:-1 tvg-id="impdtv" tvg-name="IMPD TV" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/3fdd985d-cfd6-4013-94f8-212789fcad24/igreja_mundial_150x150.jpg" group-title="Abertos",IMPD TV
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -440,11 +435,6 @@ https://clubefm1.brasilstream.com.br/hls/clubefm1/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
-#EXTINF:-1 tvg-id="rbatv-band-pa" tvg-name="Rbatv Band Pa" tvg-logo="https://glostv.com/wp-content/uploads/Tv-Carioca.webp" group-title="Abertos",Rbatv Band Pa
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-id="rbti-movies" tvg-name="RBTI MOVIES" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1785969925.png" group-title="Abertos",RBTI MOVIES
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -470,11 +460,6 @@ https://video01.logicahost.com.br/redeblitz/redeblitz/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="rede-brasil-de-televisao" tvg-name="Rede Brasil De Televisao" tvg-logo="https://glostv.com/wp-content/uploads/isTV.webp" group-title="Abertos",Rede Brasil De Televisao
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-cidade-livre" tvg-name="Rede Cidade Livre" tvg-logo="https://glostv.com/wp-content/uploads/yeeaah.webp" group-title="Abertos",Rede Cidade Livre
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -710,11 +695,6 @@ https://streamunoapp.com:3366/live/telemetrolive.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://tv02.zas.media:1936/tendatv/tendatv/playlist.m3u8
-#EXTINF:-1 tvg-id="tere-tv" tvg-name="Tere TV" tvg-logo="https://glostv.com/wp-content/uploads/Runtime-Familia.webp" group-title="Abertos",Tere TV
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://video02.logicahost.com.br/canal11teretv/canal11teretv/playlist.m3u8
 #EXTINF:-1 tvg-id="top-tv" tvg-name="Top TV" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/aef91f14-2460-487e-a0f4-889824088f84/top_tv_150x150.jpg" group-title="Abertos",Top TV
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -905,6 +885,11 @@ https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/pl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://video08.logicahost.com.br/tvcariris/tvcariris/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-casa-do-pai" tvg-name="TV Casa Do Pai" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_400_1781316386.png" group-title="Abertos",TV Casa Do Pai
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv6.voxtvhd.com.br/j1casa/j1casa/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-catve-cultura-pr" tvg-name="TV Catve Cultura Pr" tvg-logo="https://glostv.com/wp-content/uploads/Tv-vitoria11-1.webp" group-title="Abertos",TV Catve Cultura Pr
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1200,6 +1185,11 @@ https://video01.logicahost.com.br/tvlagoazul/tvlagoazul/chunklist_w1434261340.m3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
+#EXTINF:-1 tvg-id="tv-liberdade-betel" tvg-name="TV LIBERDADE BETEL" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_3_1767828979.png" group-title="Abertos",TV LIBERDADE BETEL
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv7.voxtvhd.com.br/liberdadebetel/liberdadebetel/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-liberdade-pacajus" tvg-name="TV Liberdade Pacajus" tvg-logo="https://glostv.com/wp-content/uploads/lareira-10.webp" group-title="Abertos",TV Liberdade Pacajus
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1285,16 +1275,6 @@ https://video01.brascast.com/sergio7305/sergio7305/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://isaocorp.cloudecast.com/redemeio/index.m3u8
-#EXTINF:-1 tvg-id="tv-metropole" tvg-name="TV Metropole" tvg-logo="https://glostv.com/wp-content/uploads/tv-brasil-central.webp" group-title="Abertos",TV Metropole
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-metropole-16" tvg-name="Tv Metropole 16" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_538_1788031237.png" group-title="Abertos",Tv Metropole 16
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-metropolitana-rio" tvg-name="TV METROPOLITANA RIO" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_463_1783204313.jpg" group-title="Abertos",TV METROPOLITANA RIO
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1325,6 +1305,16 @@ https://stmv1.srvif.com/tvmontana/tvmontana/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://qfm.sistemasgerais.com.br/hlsm/index.m3u8
+#EXTINF:-1 tvg-id="tv-mz" tvg-name="TV MZ" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_111_1776905348.png" group-title="Abertos",TV MZ
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv4.voxtvhd.com.br/tvmz/tvmz/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-nbt" tvg-name="TV Nbt" tvg-logo="https://glostv.com/wp-content/uploads/diario-2.webp" group-title="Abertos",TV Nbt
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-nova-mt-ltda" tvg-name="TV NOVA MT LTDA" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_355_1773029066.png" group-title="Abertos",TV NOVA MT LTDA
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1405,6 +1395,11 @@ https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8
+#EXTINF:-1 tvg-id="tv-planalto" tvg-name="TV PLANALTO" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_106_1767831555.png" group-title="Abertos",TV PLANALTO
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://pop.uniquetv.com.br/hls/tvplanaltonorte.m3u8
 #EXTINF:-1 tvg-id="tv-plug" tvg-name="TV Plug" tvg-logo="https://glostv.com/wp-content/uploads/tv-alpha.webp" group-title="Abertos",TV Plug
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1485,11 +1480,6 @@ https://video10.logicahost.com.br/tvserrana/tvserrana/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://video04.logicahost.com.br/santiagoproducoes/santiagoproducoes/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-sonata" tvg-name="TV Sonata" tvg-logo="https://glostv.com/wp-content/uploads/lucas-TV-1-1.webp" group-title="Abertos",TV Sonata
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 #EXTINF:-1 tvg-id="tv-sonora" tvg-name="TV Sonora ao vivo" tvg-logo="https://televisao.tv/images/tv-sonora.webp" group-title="Abertos",TV Sonora ao vivo
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1545,11 +1535,6 @@ https://stmv1.voxtvhd.com.br/14650/14650/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://br5093.streamingdevideo.com.br/tvv/tvv/playlist.m3u8
-#EXTINF:-1 tvg-id="tv3-curitiba" tvg-name="Tv3 Curitiba" tvg-logo="https://glostv.com/wp-content/uploads/boa-vontade-TV.webp" group-title="Abertos",Tv3 Curitiba
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://cdn.mbcbrasil.tv.br/tv3_web/index.m3u8?cookieCheck=1
 #EXTINF:-1 tvg-id="tvbc" tvg-name="TVBC" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1767823182.png" group-title="Abertos",TVBC
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1690,21 +1675,6 @@ https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stmv1.samcast.com.br/voxtv/voxtv/playlist.m3u8
-#EXTINF:-1 tvg-id="vrt-channel" tvg-name="VRT Channel" tvg-logo="https://televisao.tv/images/vrt-channel.webp" group-title="Abertos",VRT Channel
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://sistemavrt2023.vrtchannel.tv.br:3626/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="vrtchannel" tvg-name="VRTCHANNEL" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_319_1776875991.png" group-title="Abertos",VRTCHANNEL
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://sistemavrt2023.vrtchannel.tv.br:3626/stream/play.m3u8
-#EXTINF:-1 tvg-id="vtr-channel" tvg-name="VTR CHANNEL" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1778162208.png" group-title="Abertos",VTR CHANNEL
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://sistemavrt2023.vrtchannel.tv.br:3626/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="vv8-tv" tvg-name="Vv8 TV" tvg-logo="https://glostv.com/wp-content/uploads/TV-Ale-RJ.webp" group-title="Abertos",Vv8 TV
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1735,6 +1705,11 @@ https://video01.brascast.com/joao5713/joao5713/playlist.m3u8?hls_ctx=10l5kpsx
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://video04.logicahost.com.br/webtvalternativa/webtvalternativa/playlist.m3u8
+#EXTINF:-1 tvg-id="web-tv-cine" tvg-name="Web TV Cine" tvg-logo="https://televisao.tv/images/web-tv-cine.webp" group-title="Abertos",Web TV Cine
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="web-tv-cr" tvg-name="WEB TV CR" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_501_1788031463.png" group-title="Abertos",WEB TV CR
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -1905,11 +1880,6 @@ https://amogonetworx-grjngo-1-eu.plex.wurl.tv/4300.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stmv1.srvif.com/tvadorando/tvadorando/playlist.m3u8
-#EXTINF:-1 tvg-id="mega-one-tv" tvg-name="MEGA ONE TV — filmes, séries e documentários online" tvg-logo="https://televisao.tv/images/mega-one-tv.webp" group-title="Filmes e Séries",MEGA ONE TV — filmes, séries e documentários online
-#EXTGRP:Filmes e Séries
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://stmv6.voxtvhd.com.br/megaonetv/megaonetv/playlist.m3u8
 #EXTINF:-1 tvg-id="miami-vice" tvg-name="MIAMI VICE" tvg-logo="https://televisao.tv/images/miami-vice.webp" group-title="Filmes e Séries",MIAMI VICE
 #EXTGRP:Filmes e Séries
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2015,6 +1985,11 @@ https://srv3.zcast.com.br/classicosdocinema/classicosdocinema/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stmv1.liveplushd.com.br/tvexplosaofm/tvexplosaofm/chunklist_w1007241353.m3u8
+#EXTINF:-1 tvg-id="tv-manchete" tvg-name="TV Manchete Ao Vivo" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/10b56425-6519-4a41-82dc-055e30964d54/rede_manchete_150x150.jpg" group-title="Filmes e Séries",TV Manchete Ao Vivo
+#EXTGRP:Filmes e Séries
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="tvna-filmes" tvg-name="TVNA filmes" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_75_1781318006.png" group-title="Filmes e Séries",TVNA filmes
 #EXTGRP:Filmes e Séries
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2025,6 +2000,11 @@ https://stmv6.voxtvhd.com.br/tvnafilmes/tvnafilmes/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://srv3.zcast.com.br/betelhostbr/betelhostbr/playlist.m3u8
+#EXTINF:-1 tvg-id="canal-promessas" tvg-name="Canal Promessas" tvg-logo="https://glostv.com/wp-content/uploads/TVitape-.webp" group-title="Gospel",Canal Promessas
+#EXTGRP:Gospel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="despertar-tv" tvg-name="Despertar TV" tvg-logo="https://glostv.com/wp-content/uploads/Katholika-TV.webp" group-title="Gospel",Despertar TV
 #EXTGRP:Gospel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2035,6 +2015,11 @@ https://br.conectmy.com.br/DespertarTV/video.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1723703555.m3u8
+#EXTINF:-1 tvg-id="tvadoradorgospel" tvg-name="Gospel Movie Television" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/c5249387-1d79-4bba-8f42-cbabb181f427/gospel_movies_150x150.png" group-title="Gospel",Gospel Movie Television
+#EXTGRP:Gospel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 #EXTINF:-1 tvg-id="igreja-mundial" tvg-name="IGREJA MUNDIAL" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_66_1767831114.jpg" group-title="Gospel",IGREJA MUNDIAL
 #EXTGRP:Gospel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2085,6 +2070,11 @@ https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://strv.painelvox.top/plenitude/plenitude/chunklist_w1853401077.m3u8
+#EXTINF:-1 tvg-id="redesuper" tvg-name="Rede Super" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/94732c05-ad23-48ec-a6f1-2f907f678def/rede_super_150x150.jpg" group-title="Gospel",Rede Super
+#EXTGRP:Gospel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://tv02.zas.media:1936/redesuper/redesuper/chunklist_w335051883.m3u8
 #EXTINF:-1 tvg-id="rede-vida-caxias" tvg-name="Rede Vida Caxias" tvg-logo="https://glostv.com/wp-content/uploads/TV-Carajas.webp" group-title="Gospel",Rede Vida Caxias
 #EXTGRP:Gospel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2275,6 +2265,11 @@ https://cpbr.appflux.com.br:2000/hls/paroquiavianneylive/paroquiavianneylive.m3u
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://srv1.zcast.com.br/oseas3701/oseas3701/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-web-maanaim" tvg-name="TV Web Maanaim" tvg-logo="https://glostv.com/wp-content/uploads/Tela-Brasil-Tv-.webp" group-title="Gospel",TV Web Maanaim
+#EXTGRP:Gospel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://cpbr.appflux.com.br:2000/hls/maranatalive1/Source.m3u8
 #EXTINF:-1 tvg-id="canal-infantil" tvg-name="CANAL INFANTIL" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_25_1787517405.png" group-title="Infantil",CANAL INFANTIL
 #EXTGRP:Infantil
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2290,6 +2285,11 @@ https://video08.logicahost.com.br/kanucatv/kanucatv/chunklist_w412316835.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="gospelcartoon" tvg-name="Gospel Cartoon" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/bc3709fa-d651-4bf0-b3c3-d62555f96779/gospel_cartoon_150x150.png" group-title="Infantil",Gospel Cartoon
+#EXTGRP:Infantil
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-id="kuriakos-kids" tvg-name="Kuriakos Kids" tvg-logo="https://i.imgur.com/SRX6EPY.png" group-title="Infantil",Kuriakos Kids
 #EXTGRP:Infantil
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2305,16 +2305,6 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8?hls_ctx=51401p08
-#EXTINF:-1 tvg-id="otaku-sign-tv" tvg-name="Otaku Sign Tv" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_116_1767831476.png" group-title="Infantil",Otaku Sign Tv
-#EXTGRP:Infantil
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://stmv1.srvif.com/anime/anime/playlist.m3u8
-#EXTINF:-1 tvg-id="animetv" tvg-name="Otaku Sign TV Ao Vivo" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/f660da8b-6987-4678-83b3-2ad7b4e91525/otaku_sign_tv_150x150.jpg" group-title="Infantil",Otaku Sign TV Ao Vivo
-#EXTGRP:Infantil
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://stmv1.srvif.com/anime/anime/playlist.m3u8
 #EXTINF:-1 tvg-id="pitufo-tv" tvg-name="PITUFO TV" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_346_1773028632.png" group-title="Infantil",PITUFO TV
 #EXTGRP:Infantil
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2340,11 +2330,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=274
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stmv4.voxtvhd.com.br/eroaldo/eroaldo/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-mana-mocambique" tvg-name="TV Maná Moçambique ao vivo — evangelho e programação cristã" tvg-logo="https://televisao.tv/images/tv-mana-mocambique.webp" group-title="Infantil",TV Maná Moçambique ao vivo — evangelho e programação cristã
-#EXTGRP:Infantil
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/chunklist_w236221556_b413000_sleng.m3u8
 #EXTINF:-1 tvg-id="canal-gov" tvg-name="Canal Gov" tvg-logo="https://glostv.com/wp-content/uploads/rede-brasil-55.webp" group-title="Noticias",Canal Gov
 #EXTGRP:Noticias
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2375,11 +2360,6 @@ https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://video01.logicahost.com.br/newsrondonia/newsrondonia/chunklist_w457531255.m3u8
-#EXTINF:-1 tvg-id="o-sertao-e-noticia" tvg-name="O Sertão é Notícia" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_47_1779234773.png" group-title="Noticias",O Sertão é Notícia
-#EXTGRP:Noticias
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://srv3.zcast.com.br/comunicacao7839/comunicacao7839/playlist.m3u8
 #EXTINF:-1 tvg-id="radio-bandnews-fm" tvg-name="Radio Bandnews FM" tvg-logo="https://glostv.com/wp-content/uploads/bandeirantes.webp" group-title="Noticias",Radio Bandnews FM
 #EXTGRP:Noticias
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2440,11 +2420,6 @@ https://live.mediastreaming.com.br/alba/cdn.stream/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://live.stream.al.ms.gov.br/memfs/936d09fa-2827-4002-a58f-085c1826aab9.m3u8
-#EXTINF:-1 tvg-id="tv-camara" tvg-name="TV Camara" tvg-logo="https://glostv.com/wp-content/uploads/bdc.webp" group-title="Noticias",TV Camara
-#EXTGRP:Noticias
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="tv-camara-de-joao-pessoa" tvg-name="TV Camara De Joao Pessoa" tvg-logo="https://glostv.com/wp-content/uploads/sicTV.webp" group-title="Noticias",TV Camara De Joao Pessoa
 #EXTGRP:Noticias
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36

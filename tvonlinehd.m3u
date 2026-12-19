@@ -2355,6 +2355,11 @@ https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://strv.painelvox.top/plenitude/plenitude/chunklist_w1853401077.m3u8
+#EXTINF:-1 tvg-id="redesuper" tvg-name="Rede Super" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/94732c05-ad23-48ec-a6f1-2f907f678def/rede_super_150x150.jpg" group-title="Gospel",Rede Super
+#EXTGRP:Gospel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://tv02.zas.media:1936/redesuper/redesuper/chunklist_w335051883.m3u8
 #EXTINF:-1 tvg-id="rede-vida-caxias" tvg-name="Rede Vida Caxias" tvg-logo="https://glostv.com/wp-content/uploads/TV-Carajas.webp" group-title="Gospel",Rede Vida Caxias
 #EXTGRP:Gospel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
