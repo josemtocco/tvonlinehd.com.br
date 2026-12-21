@@ -525,11 +525,6 @@ https://video01.logicahost.com.br/redeblitz/redeblitz/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="rede-brasil-de-televisao" tvg-name="Rede Brasil De Televisao" tvg-logo="https://glostv.com/wp-content/uploads/isTV.webp" group-title="Abertos",Rede Brasil De Televisao
-#EXTGRP:Abertos
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-cidade-livre" tvg-name="Rede Cidade Livre" tvg-logo="https://glostv.com/wp-content/uploads/yeeaah.webp" group-title="Abertos",Rede Cidade Livre
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
