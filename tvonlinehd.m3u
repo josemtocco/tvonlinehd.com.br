@@ -295,6 +295,11 @@ https://video11.logicahost.com.br/gramadotv/gramadotv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8
+#EXTINF:-1 tvg-id="ia-channel" tvg-name="IA CHANNEL" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_60_1781318637.png" group-title="Abertos",IA CHANNEL
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://iachannel.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ijui-play" tvg-name="IJUÍ PLAY" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1767823243.png" group-title="Abertos",IJUÍ PLAY
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -790,6 +795,11 @@ https://video05.logicahost.com.br/toptvonbrasil/toptvonbrasil/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://tv.rbti.tv.br/rbti4/index.m3u8
+#EXTINF:-1 tvg-id="tudo-e-viagem" tvg-name="TUDO E VIAGEM" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_62_1781318534.png" group-title="Abertos",TUDO E VIAGEM
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://tudoeviagem.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="tv-a-critica" tvg-name="TV A Critica" tvg-logo="https://glostv.com/wp-content/uploads/ere-news.webp" group-title="Abertos",TV A Critica
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2255,6 +2265,16 @@ https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stmv6.voxtvhd.com.br/tvnafilmes/tvnafilmes/playlist.m3u8
+#EXTINF:-1 tvg-id="alma-gospel" tvg-name="ALMA GOSPEL" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_64_1781318505.png" group-title="Gospel",ALMA GOSPEL
+#EXTGRP:Gospel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://almagospel.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="alma-gospel-tv" tvg-name="ALMA GOSPEL TV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1-_trL5zF4dzWL2c2SUuJaezUfKsrN89cJ83B-JgIbxHYh-CmpSVyE59gVKNHMZ0zDjaefLcZl5tO7D-EsGsfR_OATevXq2uWEUSJSIX3uH39o6_3RxKSFf6KDZB3AykjgFqSZIpRcN5IHxZkGLXegJurvKg_CxbTanJOAn8tOrVi0gES0YdTzrBJwWs/w200-h100/ALMA%20GOSPEL%20TV.webp" group-title="Gospel",ALMA GOSPEL TV
+#EXTGRP:Gospel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://almagospel.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="betelhost-sertanejo" tvg-name="Betelhost Sertanejo" tvg-logo="https://glostv.com/wp-content/uploads/rede-SPTV.webp" group-title="Gospel",Betelhost Sertanejo
 #EXTGRP:Gospel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2320,11 +2340,6 @@ https://video11.logicahost.com.br/redeadvir01/redeadvir01/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stmv1.voxtvhd.com.br/7070/7070/playlist.m3u8
-#EXTINF:-1 tvg-id="rede-boas-novas" tvg-name="Rede Boas Novas" tvg-logo="https://glostv.com/wp-content/uploads/th-record-campinas-1.webp" group-title="Gospel",Rede Boas Novas
-#EXTGRP:Gospel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
-https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-gospel" tvg-name="REDE GOSPEL" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_65_1781318405.png" group-title="Gospel",REDE GOSPEL
 #EXTGRP:Gospel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
