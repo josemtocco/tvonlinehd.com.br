@@ -1270,6 +1270,11 @@ https://s1.tvr.ovh/video83070/video83070/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://s1.tvr.ovh/video83070/video83070/chunklist_w608215173.m3u8
+#EXTINF:-1 tvg-id="tv-inforbahia" tvg-name="TV Inforbahia" tvg-logo="https://glostv.com/wp-content/uploads/agro-mais-3.webp" group-title="Abertos",TV Inforbahia
+#EXTGRP:Abertos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://stmv4.voxtvhd.com.br/tvinforbahia/tvinforbahia/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-interior" tvg-name="TV Interior" tvg-logo="https://glostv.com/wp-content/uploads/Bluey-em-Portugues.webp" group-title="Abertos",TV Interior
 #EXTGRP:Abertos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
@@ -2340,6 +2345,11 @@ https://video11.logicahost.com.br/redeadvir01/redeadvir01/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
 https://stmv1.voxtvhd.com.br/7070/7070/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-boas-novas" tvg-name="Rede Boas Novas" tvg-logo="https://glostv.com/wp-content/uploads/th-record-campinas-1.webp" group-title="Gospel",Rede Boas Novas
+#EXTGRP:Gospel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.tvonlinehd.com.br/
+https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-gospel" tvg-name="REDE GOSPEL" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_65_1781318405.png" group-title="Gospel",REDE GOSPEL
 #EXTGRP:Gospel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
