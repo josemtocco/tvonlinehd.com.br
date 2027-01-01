@@ -1,8 +1,8 @@
-Atualização UTC: 2026-12-29T14:58:27.748997+00:00
+Atualização UTC: 2027-01-01T06:46:44.312698+00:00
 Catálogo: 603
-Vídeo confirmado: 499
-Vídeo e áudio confirmados: 498
-Inconclusivos: 46
-Falhas conclusivas: 58
-Mantidos: 561
+Vídeo confirmado: 492
+Vídeo e áudio confirmados: 491
+Inconclusivos: 44
+Falhas conclusivas: 67
+Mantidos: 562
 Contadores congelados: False
